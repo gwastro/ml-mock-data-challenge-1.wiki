@@ -1,5 +1,3 @@
-# MLGWSC-1 Wiki
-
 Welcome to the wiki for the first Machine Learning Gravitational-Wave Search mock data Challenge (MLGWSC-1). Here you will find more detailed information on the requirements for participation, the data sets, as well as the timeline. We also provide a set of basic tutorials for those not already familiar with the details of gravitational-wave data analysis.
 
 The MLGWSC-1 is a mock data challenge hosted by the Albert-Einstein-Institute Hannover and the Friedrich-Schiller Universität Jena that tasks participants with finding gravitational-wave signals embedded in noise. It aims to compare state-of-the-art machine learning based algorithms with currently in-use search pipelines. For this purpose, four distinct data sets of increasing realism are used to evaluate the sensitivity as well as the computational efficiency of the submissions. For more details on the data sets please refer to the dedicated wiki page [here]().
