@@ -7,7 +7,8 @@ All results will be collectively published and anyone submitting a search algori
 
 ## List of dedicated pages and sections
 * [[Data sets|Data-Sets]]
-* [Submission details]()
+* [[Submission details|Submission-Details]]
+   * [[Submission procedure|Submission-Details#Submission-procedure]]
    * [Input/Output format]()
    * [Algorithm submission format]()
    * [Evaluation metrics]()
