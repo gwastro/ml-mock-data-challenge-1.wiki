@@ -9,9 +9,9 @@ All results will be collectively published and anyone submitting a search algori
 * [[Data sets|Data-Sets]]
 * [[Submission details|Submission-Details]]
    * [[Submission procedure|Submission-Details#Submission-procedure]]
-   * [Input/Output format]()
-   * [Algorithm submission format]()
-   * [Evaluation metrics]()
+   * [[Input/Output format|Submission-Details#Algorithm-input/output-format]]
+   * [[Algorithm submission format|Submission-Details#Algorithm-format]]
+   * [[Evaluation metrics|Submission-Details#Evaluation-metrics]]
 * [Publication details]()
 * [Provided software]()
 * [Timeline]()
