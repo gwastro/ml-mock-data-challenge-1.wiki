@@ -5,7 +5,7 @@ The MLGWSC-1 is a mock data challenge hosted by the Albert-Einstein-Institute Ha
 All results will be collectively published and anyone submitting a search algorithm gains co-authorship. Submissions may be retracted at any point prior to the final publication as this is explicitly not a competitive challenge. To submit an algorithm please notify us of your intend by writing to [marlin.schaefer@aei.mpg.de](mailto:marlin.schaefer@aei.mpg.de) by December 31st, 2021. The deadline for algorithm submission is February 28th, 2021. For details on the publication, please refer to [this page]() and for details on the submission, please refer to [this page]().
 
 ## List of dedicated pages and sections
-* [Data sets]()
+* [[Data sets|Data-Sets]]
 * [Submission details]()
    * [Input/Output format]()
    * [Algorithm submission format]()
