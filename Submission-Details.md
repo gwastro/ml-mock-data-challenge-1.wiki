@@ -84,3 +84,23 @@ singularity run singularity_image.sif input_path.hdf output_path.hdf
 ```
 
 ## Evaluation metrics
+We will calculate the following metrics for any of the submitted algorithms. Each of these metrics will be described in detail in the following subsections.
+| Metric             | Short description                                                                                                                                                                                                                                                |
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| false-alarm rate   | Any event will be assigned a false-alarm rate. This false-alarm rate is the number of false positives per unit time with a ranking statistic larger than the considered event. The false positives will be determined on data containing no injections.          |
+| sensitive distance | The search overall will be assigned a sensitive distance. The sensitive distance measures out to which distance sources can be detected at or below a given false-alarm rate. It is directly related to the number of detected signals at that false-alarm rate. |
+| runtime            | Because all searches are run on the same hardware, we also report the wall-time used by the search algorithm to perform pre-processing, evaluation and post-processing.                                                                                          |
+
+### false-alarm rate
+The false-alarm rate (FAR) is a measure for how often the search is expected to return a false-positive event with a ranking statistic larger than a given threshold. It is calculated by applying the search algorithm to pure noise data and applying thresholds to the returned events. At each threshold the number of remaining events is divided by the total analyzed time.
+
+The thresholds are determined by running the algorithm over the same noise data containing injected signals. Each returned event is then checked against the known injection times. If an injection was made within the time frame allowed by the search algorithm (the `var` stat) around the event, the event is flagged as a true positive. The thresholds for the FAR calculation are then the ranking statistics of the true positives.
+
+### sensitive distance
+The sensitive distance is a measure for how well the search is able to detect signals at a given false-alarm rate and takes the input distribution into account. It is, therefore, more informative than the true positive rate, which can be altered by altering the test set parameters. For details on the calculation for arbitrary distributions please refer to [[1](#References)]. Since the distribution of signals in our test set is made uniform in volume, the calculation of the sensitive volume reduces to the fraction of detected signals multiplied by the volume of a sphere with radius of the maximum injected distance. This volume is finally converted to a distance by inferring the radius of a sphere with such volume.
+
+### runtime
+The runtime is tracked by noting the time when calling the script to evaluate input data (see the section [Algorithm format](#Algorithm-format) above) and when it returns. We measure it twice: Once when evaluating data containing injections and once when evaluating pure noise. Both values will be reported. We do not average the wall-time over multiple runs. This metric is not calculated by the provided `evaluate.py` script.
+
+## References
+ * [1]:  S. A. Usman et al., [The PyCBC search for gravitational waves from compact binary coalescence](https://doi.org/10.1088/0264-9381/33/21/215004), Class. Quant. Grav.33, 215004(2016), [arXiv:1508.02357](https://arxiv.org/abs/1508.02357) [gr-qc]
