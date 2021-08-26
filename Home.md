@@ -14,6 +14,8 @@ All results will be collectively published and anyone submitting a search algori
    * [[Evaluation metrics|Submission-Details#Evaluation-metrics]]
 * [Publication details]()
 * [[Provided software|Provided-software]]
+* [[List of Participants|List-of-Participants]]
 * [Timeline]()
 * [Tutorials]()
+* [[Support|Support]]
 
