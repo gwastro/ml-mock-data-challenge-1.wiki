@@ -6,6 +6,9 @@ We want to highlight that we encourage any participating group to write a public
 
 ### Introduction
 
+### Contributions
+Here the different groups will be introduced briefly. Each group will be asked to write up to 3 paragraphs on their algorithm. Any supplemental material (e.g. open source code) and accompanying publications describing the algorithm in detail should be referenced here.
+
 ### Testing Methodology
 
 ### Results
