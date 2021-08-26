@@ -9,14 +9,15 @@ We want to highlight that we encourage any participating group to write a public
 ### Testing Methodology
 
 ### Results
+Each contribution is tested on all 4 data sets, irrespective of the data set it was optimized for. We will mark entries which were not optimized for a specific data set in each table accordingly.
 
-#### Data Set 1
+We provide a table summarizing the results of all contributions on the metrics for each data set. The table will have the format shown below. Furthermore, we will give a brief discussion of the contributions optimized for this data set and their specific advantages.
 
-#### Data Set 2
+![Table of Contributions (Example)](https://github.com/gwastro/ml-mock-data-challenge-1/blob/master/wiki/contrib-table.png)
 
-#### Data Set 3
+For each of the data sets we will also provide two figures. Both will show the sensitive distance as a function of the false-alarm rate. The first plot will show all contributions, whereas the second one will only show those algorithms optimized on the data set at question. An example plot is shown below.
 
-#### Data Set 4
+![Sensitivity plot (Example)](https://github.com/gwastro/ml-mock-data-challenge-1/blob/master/wiki/example-sens-plot.png)
 
 ### Conclusions
 
@@ -25,3 +26,5 @@ We want to highlight that we encourage any participating group to write a public
 ### Detailed Architecture description
 
 ### Training details
+
+### Detailed description of the testing algorithm
