@@ -7,6 +7,6 @@ This page provides access to the tutorial material concerning this mock data cha
 * Detector noise
 * Matched filtering
 
-## Neural networks
+### Neural networks
 * What is a neural network and how to train it
 * Single detector convolutional neural network for gravitational-wave detection
