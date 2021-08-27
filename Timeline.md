@@ -32,6 +32,6 @@ We plan to circulate the finished draft of the collaboration paper on this date.
 ## Change request deadline
 Up to this date we allow for change requests to be made. Afterwards we will implement the comments to the best of our abilities. Contributions may be retracted even after this deadline.
 
-## Submission of the collaboration paper to journal
-On this date we plan to submit the paper to the journal.
+## Wrap up meeting
+We plan to host a second meeting once the project is finished. At this meeting we want to give all participants the opportunity to present their work and highlight key-points of their approach. We also want to help connect the community at large.
 
