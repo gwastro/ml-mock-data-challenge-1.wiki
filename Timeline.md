@@ -1,7 +1,7 @@
 On this page you can find information about the projected timeline for the mock data challenge. Dates after the submission deadline are subject to change.
 
 * October 1st, 2021: Public announcement of the mock data challenge MLGWSC-1
-* October 20th, 2021: Kick-off meeting (introduction and [[tutorials|Tutorials]])
+* October 20th, 2021: [Kick-off meeting](#Kick-off-meeting) (introduction and [[tutorials|Tutorials]])
 * December 31st, 2021: Deadline for registration
 * March 31st, 2022: Submission deadline
 * April 7th, 2022: Validation set result confirmation deadline
