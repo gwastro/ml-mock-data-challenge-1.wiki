@@ -3,7 +3,7 @@ This page provides access to the tutorial material concerning this mock data cha
 ## List of tutorials
 ### Gravitational waves
 * Non-spinning binary black hole waveforms
-* Precession and higher order modes effects
+* Precession and higher order mode effects
 * Detector noise
 * Matched filtering
 
