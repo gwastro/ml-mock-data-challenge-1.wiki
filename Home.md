@@ -18,5 +18,5 @@ All results will be collectively published and anyone submitting a search algori
 * [[Timeline|Timeline]]
 * [[Tutorials|Tutorials]]
 * [[Support|Support]]
-* [[About us|about]]
+* [[About us|About-Us]]
 
