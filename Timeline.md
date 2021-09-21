@@ -18,7 +18,7 @@ Details on the individual items can be found below.
 The kick-off meeting will be used to once again present the goals of this project as well as provide a few basic tutorials. During the kick-off meeting we want to enable groups to get to know each other as well as provide useful information to those who are not yet familiar with gravitational-wave searches based on machine learning. The tutorials will cover only the very basics, such as the expected signal morphologies for the different data sets, the noise characteristics of the detector, or a very basic example of training a neural network to search for gravitational waves. Details on the tutorials can be found [[here|Tutorials]].
 
 ## Registration deadline
-On this date you will need to have declared your intend to participate in the MLGWSC-1. To do so please send a mail to [marlin.schaefer@aei.mpg.de](mailto:marlin.schaefer@aei.mpg.de). You will not yet need to submit any algorithms!
+On this date you will need to have declared your intend to participate in the MLGWSC-1. To do so please send a mail to [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de). You will not yet need to submit any algorithms!
 
 ## Submission deadline
 This is the deadline at which you will need to have submitted your algorithm. For details on the submission procedure refer to [[this page|Submission-details]]. It is enough to submit your network by this date. The results on the validation set must not yet be confirmed. (See next section for details on the validation results confirmation deadline)
