@@ -1,6 +1,23 @@
-This page describes the usage of the two scripts `generate_data.py` and `evaluate.py` provided in this repository. It does not describe any auxiliary code or the details of the implementation.
+This page describes the usage of the two scripts `generate_data.py` and `evaluate.py` provided in this repository. It does not describe any auxiliary code or the details of the implementation. If you encounter any problems, find any bugs, or need help please contact us via mail at [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de) or via Slack. For more details see our [[support page|Support]].
 
 ## Requirements
+To run the code in this repository a working installation of Python 3.7 or higher as well as an adequately new version of PyCBC are required.
+If you need to install Python 3.7 make sure to also install the appropriate python development libraries. For Ubuntu the commands would be
+```
+sudo apt-get install python3.7
+sudo apt-get install python3.7-dev
+```
+We recommend to use a virtual environment for this mock data challenge. To create one you can use virtualenv
+```
+virtualenv -p python3.7 <env-name>
+source <env-name>
+```
+To install an appropriate version of PyCBC use
+```
+pip install --upgrade pip setuptools
+pip install -e git+https://github.com/gwastro/pycbc.git@4a8ec70d5cd86322e1cbec760568ba34f33173d8#egg=pycbc
+```
+All other dependencies should be automatically installed.
 
 ## generate_data.py
 This script contains the code to generate mock data for testing. To use it multiple options can be specified. An example call specifying the most common options would be
@@ -35,6 +52,24 @@ python -c "from generate_data import download_data; download_data()"
 ```
 or from the URL `https://www.atlas.aei.uni-hannover.de/work/marlin.schaefer/MDC/real_noise_file.hdf`.
 
-For more control over the data generating process the functions from the script can be called directly. We consider this advanced usage and do not document it beyond the comments in the code. If you have any questions, feel free to message us at [marlin.schaefer@aei.mpg.de](mailto:marlin.schaefer@aei.mpg.de).
+For more control over the data generating process the functions from the script can be called directly. We consider this advanced usage and do not document it beyond the comments in the code.
 
 ## evaluate.py
+This script contains the functionality to get the false-alarm rate (FAR) as well as the sensitivity of the search algorithm. It requires the file containing the injections, the file containing the foreground input data, as well as the event files returned by the search algorithm applied to the foreground and background data. It returns a file of the HDF5 format containing many different datasets. The most important of these are labeled `far` and `sensitive-distance`. They are of the same length and values of the `sensitive-distance` correspond to the `far` value at the same index. To plot them, they have to be sorted by the `far` values. An example-call to the script would be
+```
+./evaluate.py \
+--injection-file injections.hdf \
+--foreground-events <path to output of algorithm on foreground data> \
+--foreground-files foreground.hdf \
+--background-events <path to output of algorithm on background data> \
+--output-file eval-output.hdf \
+--verbose
+```
+The options mean the following
+ * The option `--injection-file` specifies the injections that were used to create the foreground data. It corresponds to the output of `generate_data.py --output-injection-file` or the path given to `generate_data.py --injection-file`.
+ * The option `--foreground-events` specifies the output of the algorithm that was obtained using the foreground file returned by `generate_data.py --output-foreground-file`. For details on the structure of these files please refer to [[this page|Submission-Details#algorithm-inputoutput-format]]. Multiple paths may be provided if the input data was split into multiple parts.
+ * The option `--foreground-files` specifies the foreground data that was used as input to the algorithm. This file is only used to determine which injections were actually contained in the foreground data and how much data was analyzed. It has to be the file created by `generate_data.py --output-foreground-file`. Multiple paths may be provided if the input data was split into multiple parts.
+ * The option `--background-events` specifies the output of the algorithm that was obtained using the background file returned by `generate_data.py --output-background-file`. For details on the structure of these files please refer to [[this page|Submission-Details#algorithm-inputoutput-format]]. Multiple paths may be provided if the input data was split into multiple parts.
+ * The option `--output-file` specifies where the analysis output should be stored.
+ * The option `--verbose` tells the script to print status updates.
+ * An option `--force` exists to allow the code to overwrite existing files.
