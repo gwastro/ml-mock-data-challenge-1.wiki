@@ -1,9 +1,9 @@
 This page lists information on the submission procedure, algorithm and data formats, as well as the evaluation metrics.
 
 ## Submission procedure
-If you and/or your group want to participate in the mock data challenge, we kindly ask you to contact us at [marlin.schaefer@aei.mpg.de](mailto:marlin.schaefer@aei.mpg.de) by December 31st, 2021. As all evaluation is done manually and we aim to be in close correspondence with any participants, we limit the number of submissions to roughly 30.
+If you and/or your group want to participate in the mock data challenge, we kindly ask you to contact us at [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de) by December 31st, 2021. As all evaluation is done manually and we aim to be in close correspondence with any participants, we limit the number of submissions to roughly 30.
 
-Once registered, you have time to work on your final submission until Feburary 28th, 2022 which is the final submission deadline. To submit your algorithm we ask you to send us a mail with the required code attached or to share a git-repository. In case files are too large to be transferred via standard e-mail we offer the use of Cryptshare to transfer large files. If neither of these options work, feel free to get in contact with us at [marlin.schaefer@aei.mpg.de](mailto:marlin.schaefer@aei.mpg.de).
+Once registered, you have time to work on your final submission until Feburary 28th, 2022 which is the final submission deadline. To submit your algorithm we ask you to send us a mail with the required code attached or to share a git-repository. In case files are too large to be transferred via standard e-mail we offer the use of Cryptshare to transfer large files. If neither of these options work, feel free to get in contact with us at [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de).
 
 We will evaluate each submission on a smaller validation set and return the metrics derived on this validation set to the submitting group. We then ask the group to verify that we are able to reproduce the expected search behavior within margin of error. This allows groups to make sure that the submitted algorithm was the correct version and that no unexpected error occurred. We explicitly ask groups to not use this as a means to optimize their code and only view it as a verification step.
 
