@@ -1,3 +1,5 @@
+**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
+
 This page describes the usage of the two scripts `generate_data.py` and `evaluate.py` provided in this repository. It does not describe any auxiliary code or the details of the implementation. If you encounter any problems, find any bugs, or need help please contact us via mail at [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de) or via Slack. For more details see our [[support page|Support]].
 
 ## Requirements
