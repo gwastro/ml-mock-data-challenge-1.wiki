@@ -25,18 +25,6 @@ The file structure may look something like this
 ```
 root
 ├── attrs
-│   ├── dataset
-│   ├── start_offset
-│   ├── duration
-│   ├── seed
-│   ├── low_frequency_cutoff
-│   ├── sample_rate
-│   ├── filter_duration
-│   ├── min_segment_duration
-│   ├── real_noise_path
-│   ├── slide_buffer
-│   ├── segment_path
-│   └── detectors
 ├── H1
 │   ├── 0
 │   │   └── attrs
