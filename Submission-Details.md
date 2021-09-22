@@ -17,7 +17,9 @@ The submission may be retracted at any point prior to final publication of the p
 ### Input
 Each algorithm is expected to process a [HDF5 file](https://www.hdfgroup.org/solutions/hdf5/) containing the raw detector data. Details on this data can be found [[here|Data-Sets]]. It is expected that any required pre-processing is done by the algorithm itself.
 
-The input file contains two groups `H1` and `L1` which store one or multiple datasets for the detectors Hanford and Livingston, respectively. The datasets are named by their integer start times. The exact start time is stored in the attributes of each of these datasets under the key `start_time`. The attributes of the file contain information to reproduce this file.
+The input file contains two groups `H1` and `L1` which store one or multiple datasets for the detectors Hanford and Livingston, respectively. The datasets are named by their integer start times. The exact start time is stored in the attributes of each of these datasets under the key `start_time`.
+
+The attributes of the file contain meta-data to reproduce this file. This meta-data will be stripped from the final test-set to prevent the usage by the algorithm.
 
 The file structure may look something like this
 ```
