@@ -1,3 +1,5 @@
+**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
+
 ## Organization Team
 * Marlin B. Schäfer
 * Alexander H. Nitz
