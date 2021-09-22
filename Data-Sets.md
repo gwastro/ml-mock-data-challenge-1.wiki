@@ -1,3 +1,5 @@
+**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
+
 This page describes the four data sets which are used to test the submitted algorithms. Software to create instances of these data sets is provided in the script `generate_data.py` of this repository. For details on the usage of this script, please refer to the main page about the available software [here]().
 
 There are four distinct data sets labeled by an increasing integer index. The higher the index, the more realistic the data set.
