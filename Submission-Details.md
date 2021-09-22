@@ -1,3 +1,5 @@
+**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
+
 This page lists information on the submission procedure, algorithm and data formats, as well as the evaluation metrics.
 
 ## Submission procedure
@@ -15,11 +17,24 @@ The submission may be retracted at any point prior to final publication of the p
 ### Input
 Each algorithm is expected to process a [HDF5 file](https://www.hdfgroup.org/solutions/hdf5/) containing the raw detector data. Details on this data can be found [[here|Data-Sets]]. It is expected that any required pre-processing is done by the algorithm itself.
 
-The input file contains two groups `H1` and `L1` which store one or multiple datasets for the detectors Hanford and Livingston, respectively. The datasets are named by their integer start times. The exact start time is stored in the attributes of each of these datasets under the key `start_time`.
+The input file contains two groups `H1` and `L1` which store one or multiple datasets for the detectors Hanford and Livingston, respectively. The datasets are named by their integer start times. The exact start time is stored in the attributes of each of these datasets under the key `start_time`. The attributes of the file contain information to reproduce this file.
 
 The file structure may look something like this
 ```
 root
+├── attrs
+│   ├── dataset
+│   ├── start_offset
+│   ├── duration
+│   ├── seed
+│   ├── low_frequency_cutoff
+│   ├── sample_rate
+│   ├── filter_duration
+│   ├── min_segment_duration
+│   ├── real_noise_path
+│   ├── slide_buffer
+│   ├── segment_path
+│   └── detectors
 ├── H1
 │   ├── 0
 │   │   └── attrs
@@ -73,7 +88,7 @@ The algorithm is expected to output a single [HDF5 file](https://www.hdfgroup.or
 ## Algorithm format
 You may either submit an executable that can be run via `./` using the [installed software stack]() or a singularity image if you have further software dependencies. In case of any problems or questions feel free to contact us directly or join our [monthly support calls]().
 
-Either way the program needs to accept to positional arguments, where the first is the absolute path to the [input file](#Input) and the second is the absolute path at which the [output file](#Output) should be stored.
+Either way the program needs to accept two positional arguments, where the first is the absolute path to the [input file](#Input) and the second is the absolute path at which the [output file](#Output) should be stored.
 
 Example:
 ```
@@ -89,7 +104,7 @@ We will calculate the following metrics for any of the submitted algorithms. Eac
 |--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | false-alarm rate   | Any event will be assigned a false-alarm rate. This false-alarm rate is the number of false positives per unit time with a ranking statistic larger than the considered event. The false positives will be determined on data containing no injections.          |
 | sensitive distance | The search overall will be assigned a sensitive distance. The sensitive distance measures out to which distance sources can be detected at or below a given false-alarm rate. It is directly related to the number of detected signals at that false-alarm rate. |
-| runtime            | Because all searches are run on the same hardware, we also report the wall-time used by the search algorithm to perform pre-processing, evaluation and post-processing.                                                                                          |
+| runtime            | Because all searches are run on the same hardware, we also report the wall-time used by the search algorithm to perform pre-processing, evaluation, and post-processing.                                                                                          |
 
 ### false-alarm rate
 The false-alarm rate (FAR) is a measure for how often the search is expected to return a false-positive event with a ranking statistic larger than a given threshold. It is calculated by applying the search algorithm to pure noise data and applying thresholds to the returned events. At each threshold the number of remaining events is divided by the total analyzed time.
