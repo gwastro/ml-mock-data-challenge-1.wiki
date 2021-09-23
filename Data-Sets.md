@@ -11,7 +11,7 @@ All data sets contain time domain data from the two detectors in Hanford and Liv
 
 ![Fixed parameter distributions: isotropic in sky location, inclination uniform in cosine angle, coalescence phase and polarization uniform from 0 to 2 Pi](https://github.com/gwastro/ml-mock-data-challenge-1/blob/master/wiki/fixed-parameters.png "Parameter distributions")
 
-The data for any of the data sets is chopped up into multiple parts, where each part has a minimum duration of 2 hours. These parts may be uncorrelated.
+The data for any of the data sets is chopped up into multiple parts, where each part has a minimum duration of 2 hours. These parts may be uncorrelated. Therefore, no signals are being injected in the first and final 30 seconds of each part.
 
 ### Data Set 1
 All noise is simulated from the power spectral density `aLIGOZeroDetHighPower` and, therefore, Gaussian. The same power spectral density is used in both detectors. Signals are simulated with component masses ranging from 10 to 50 solar masses and spins are set to 0. Only the fundamental mode is simulated.
