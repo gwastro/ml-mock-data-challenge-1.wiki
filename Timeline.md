@@ -1,12 +1,11 @@
-**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
-
 On this page you can find information about the projected timeline for the mock data challenge. Dates after the submission deadline are subject to change.
 
-* October 1st, 2021: Public announcement of the mock data challenge MLGWSC-1
-* October 20th, 2021: [Kick-off meeting](#Kick-off-meeting) (introduction and [[tutorials|Tutorials]])
+* September 30th, 2021: Public announcement of the mock data challenge MLGWSC-1
+* October 12th, 2021: [Kick-off meeting](#Kick-off-meeting) (introduction and [[tutorials|Tutorials]])
 * December 31st, 2021: [Deadline for registration](#Deadline-for-registration)
 * March 31st, 2022: [Submission deadline](#Submission-deadline)
 * April 7th, 2022: [Validation set result confirmation deadline](#Validation-set-result-confirmation-deadline)
+* April 13th, 2022: [Short summary deadline](#Short-summary-deadline)
 * April 15th, 2022: [Circulation of the collaboration paper draft](#Circulation-of-the-collaboration-paper-draft)
 * April 27th, 2022: [Change request deadline](#Change-request-deadline)
 * May 2nd, 2022: Submission of the collaboration paper to journal
@@ -19,6 +18,17 @@ Details on the individual items can be found below.
 ## Kick-off meeting
 The kick-off meeting will be used to once again present the goals of this project as well as provide a few basic tutorials. During the kick-off meeting we want to enable groups to get to know each other as well as provide useful information to those who are not yet familiar with gravitational-wave searches based on machine learning. The tutorials will cover only the very basics, such as the expected signal morphologies for the different data sets, the noise characteristics of the detector, or a very basic example of training a neural network to search for gravitational waves. Details on the tutorials can be found [[here|Tutorials]].
 
+Below you can find the schedule
+| Time (CEST)   | Topic                                                                                            |
+|---------------|--------------------------------------------------------------------------------------------------|
+| 15:00 - 15:30 | Welcome and introduction                                                                         |
+| 15:30 - 16:00 | Questions and feedback                                                                           |
+| 16:00 - 16:30 | Introduction code base and [example code](https://github.com/gwastro/ml-mock-data-challenge-1/tree/master/examples) |
+| 16:30 - 16:45 | Break                                                                                            |
+| 16:45 - 17:30 | Tutorial: Gravitational-wave basics                                                              |
+| 17:30 - 17:45 | Break                                                                                            |
+| 17:45 - 18:30 | Tutorial: Machine learning basics                                                                |
+
 ## Registration deadline
 On this date you will need to have declared your intend to participate in the MLGWSC-1. To do so please send a mail to [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de). You will not yet need to submit any algorithms!
 
@@ -27,6 +37,9 @@ This is the deadline at which you will need to have submitted your algorithm. Fo
 
 ## Validation set result confirmation deadline
 Once you have submitted your algorithm, we will run it on a validation set. The results on this set will be returned for you to validate that the algorithm behaves as expected (for details please refer to [[this page|Submission-details]]). This date specifies the last opportunity to give us the okay that the algorithm performs as expected. Any results which were not validated by this date will not be considered for the final publication.
+
+## Short summary deadline
+We ask each group to provide a summary of their work of up to three paragraphs. This date is the deadline to provide this summary to the organization team. Please send the summary to [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de)
 
 ## Circulation of the collaboration paper draft
 We plan to circulate the finished draft of the collaboration paper on this date. Through this groups will get to know the performance of their algorithm on the final test set. Any group may propose changes to the text or retract their contribution. For details on the structure and contents of the paper, please refer to [[this page|Publication-details]].
