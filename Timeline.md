@@ -11,7 +11,7 @@ On this page you can find information about the projected timeline for the mock 
 * May 2nd, 2022: Submission of the collaboration paper to journal
 * May 28th, 2022: [Wrap up meeting](#Wrap-up-meeting)
 
-During the entire time there will be support calls on the first Wednesday of every month at 10am, 3pm, and 5pm Berlin time. These support calls start on October 6th, 2021. For details, please refer to [[the support page|Support]].
+During the entire time there will be support calls on the first Wednesday of every month at 10am, 3pm, and 5pm Berlin time. These support calls start on November 3rd, 2021. For details, please refer to [[the support page|Support]].
 
 Details on the individual items can be found below.
 
