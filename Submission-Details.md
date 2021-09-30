@@ -1,5 +1,3 @@
-**!!!DISCLAIMER: ALL INFORMATION CONTAINED IN THIS REPOSITORY IS PRELIMINARY AND SUBJECT TO CHANGE!!!**
-
 This page lists information on the submission procedure, algorithm and data formats, as well as the evaluation metrics.
 
 ## Submission procedure
@@ -76,7 +74,7 @@ The algorithm is expected to output a single [HDF5 file](https://www.hdfgroup.or
 | var  | The timing accuracy of the prediction. The returned `time` may not coincide with an injection perfectly. This number gives the allowed tolerance around an injection time to accept true positives, i.e. the maximum allowed separation between an injection and the recovered event time. Note, this value may be constant for all returned events. |
 
 ## Algorithm format
-You may either submit an executable that can be run via `./` using the [installed software stack]() or a singularity image if you have further software dependencies. In case of any problems or questions feel free to contact us directly or join our [monthly support calls]().
+You may either submit an executable that can be run via `./` using the [installed software stack](https://github.com/gwastro/ml-mock-data-challenge-1/blob/master/wiki/packages.txt) or a singularity image if you have further software dependencies. In case of any problems or questions feel free to contact us directly or join our [[monthly support calls|Support]].
 
 Either way the program needs to accept two positional arguments, where the first is the absolute path to the [input file](#Input) and the second is the absolute path at which the [output file](#Output) should be stored.
 
@@ -87,6 +85,7 @@ Example:
 ```
 singularity run singularity_image.sif input_path.hdf output_path.hdf
 ```
+Working examples can be found in the [examples folder](https://github.com/gwastro/ml-mock-data-challenge-1/tree/master/examples) of the repository.
 
 ## Evaluation metrics
 We will calculate the following metrics for any of the submitted algorithms. Each of these metrics will be described in detail in the following subsections.
@@ -97,12 +96,10 @@ We will calculate the following metrics for any of the submitted algorithms. Eac
 | runtime            | Because all searches are run on the same hardware, we also report the wall-time used by the search algorithm to perform pre-processing, evaluation, and post-processing.                                                                                          |
 
 ### false-alarm rate
-The false-alarm rate (FAR) is a measure for how often the search is expected to return a false-positive event with a ranking statistic larger than a given threshold. It is calculated by applying the search algorithm to pure noise data and applying thresholds to the returned events. At each threshold the number of remaining events is divided by the total analyzed time.
-
-The thresholds are determined by running the algorithm over the same noise data containing injected signals. Each returned event is then checked against the known injection times. If an injection was made within the time frame allowed by the search algorithm (the `var` stat) around the event, the event is flagged as a true positive. The thresholds for the FAR calculation are then the ranking statistics of the true positives.
+The false-alarm rate (FAR) is a measure for how often the search is expected to return a false-positive event with a ranking statistic larger than a given threshold. It is calculated by applying the search algorithm to pure noise data and applying thresholds to the returned events. At each threshold the number of remaining events is divided by the total analyzed time. We use every event returned on the background as a single threshold.
 
 ### sensitive distance
-The sensitive distance is a measure for how well the search is able to detect signals at a given false-alarm rate and takes the input distribution into account. It is, therefore, more informative than the true positive rate, which can be altered by altering the test set parameters. For details on the calculation for arbitrary distributions please refer to [[1](#References)]. Since the distribution of signals in our test set is made uniform in volume, the calculation of the sensitive volume reduces to the fraction of detected signals multiplied by the volume of a sphere with radius of the maximum injected distance. This volume is finally converted to a distance by inferring the radius of a sphere with such volume.
+The sensitive distance is a measure for how well the search is able to detect signals at a given false-alarm rate and takes the input distribution into account. It is, therefore, more informative than the true positive rate, which can be altered by altering the test set parameters. For details on the calculation for arbitrary distributions please refer to [[1](#References)]. Since the distribution of signals in our test set is made uniform in volume, the calculation of the sensitive volume reduces to the fraction of detected signals multiplied by the volume of a sphere with radius of the maximum injected distance. This volume is finally converted to a distance by inferring the radius of a sphere with such volume. The sensitive distance is calculated for every false-alarm rate.
 
 ### runtime
 The runtime is tracked by noting the time when calling the script to evaluate input data (see the section [Algorithm format](#Algorithm-format) above) and when it returns. We measure it twice: Once when evaluating data containing injections and once when evaluating pure noise. Both values will be reported. We do not average the wall-time over multiple runs. This metric is not calculated by the provided `evaluate.py` script.
