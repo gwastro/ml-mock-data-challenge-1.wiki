@@ -1,8 +1,8 @@
-This page describes the four data sets which are used to test the submitted algorithms. Software to create instances of these data sets is provided in the script `generate_data.py` of this repository. For details on the usage of this script, please refer to the main page about the available software [here]().
+This page describes the four data sets which are used to test the submitted algorithms. Software to create instances of these data sets is provided in the script `generate_data.py` of this repository. For details on the usage of this script, please refer to the main page about the available software [[here|Provided-Software]].
 
 There are four distinct data sets labeled by an increasing integer index. The higher the index, the more realistic the data set.
 
-For final evaluation each data set will be of 1 month duration. They will be generated using the provided script with an unknown seed. All submission are then applied to these data sets and evaluated as detailed [here]().
+For final evaluation each data set will be of 1 month duration. They will be generated using the provided script with an unknown seed. All submission are then applied to these data sets and evaluated as detailed [[here|Submission-Details#Evaluation-metrics]].
 
 ## Details
 All data sets contain time domain data from the two detectors in Hanford and Livingston sampled at 2048Hz. This data is raw, i.e. no pre-processing like whitening, bandpassing, etc. has been performed on it. The only pre-processing applied is a high-pass filter of 15 Hz. Injected waveforms are generated using the waveform approximant IMRPhenomXPHM with a lower frequency cutoff of 20 Hz. The parameters shown in the table below are the same for all four data sets. Other parameters are varied as described in the following sections.
