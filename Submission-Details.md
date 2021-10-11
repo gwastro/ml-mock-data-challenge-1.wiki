@@ -104,5 +104,13 @@ The sensitive distance is a measure for how well the search is able to detect si
 ### runtime
 The runtime is tracked by noting the time when calling the script to evaluate input data (see the section [Algorithm format](#Algorithm-format) above) and when it returns. We measure it twice: Once when evaluating data containing injections and once when evaluating pure noise. Both values will be reported. We do not average the wall-time over multiple runs. This metric is not calculated by the provided `evaluate.py` script.
 
+## Available Hardware for testing
+We will perform all validation and testing manually on the hardware resources listed below
+| Hardware | Available                            |
+|----------|--------------------------------------|
+| CPU      | 2 x 8 (16) cores (threads) @ 2.5 GHz |
+| GPU      | 8x NVIDIA RTX 2070 Super (8GB VRAM)  |
+| Memory   | 192 GB                               |
+
 ## References
  * [1]:  S. A. Usman et al., [The PyCBC search for gravitational waves from compact binary coalescence](https://doi.org/10.1088/0264-9381/33/21/215004), Class. Quant. Grav.33, 215004(2016), [arXiv:1508.02357](https://arxiv.org/abs/1508.02357) [gr-qc]
