@@ -16,7 +16,7 @@ During the entire time there will be support calls on the first Wednesday of eve
 Details on the individual items can be found below.
 
 ## Kick-off meeting
-The recording of the kick-off meeting can be found [here](https://mpi-aei.zoom.us/rec/share/lEob0H_ZkGSnET_QzkS0WIf89pPKWJBaGCkInU3Bt5HTzPLTuXOM4IVPrwP31z-Z.7pRhAlbO591xTgKf?startTime=1634043750000). The first block with "Welcome and introduction", "Questions & Feedback", and "Introduction to the codebase" spans the time from 0:00:00 - 1:16:42. The gravitational wave tutorial is presented from 1:17:15 - 1:51:34 and the machine learning tutorial is presented from 1:52:30 - 2:59:32.
+The recording of the kick-off meeting can be found [here](https://mpi-aei.zoom.us/rec/share/dpH_eSMUlD3oPwt3Hsg2aofGM27v-otVF51n9QcqqbIKMHq_P4DclY7A33uaGFGC.sm0ynzgC628ono5A?startTime=1634043750000). The first block with "Welcome and introduction", "Questions & Feedback", and "Introduction to the codebase" spans the time from 0:00:00 - 1:16:42. The gravitational wave tutorial is presented from 1:17:15 - 1:51:34 and the machine learning tutorial is presented from 1:52:30 - 2:59:32.
 
 The kick-off meeting will be used to once again present the goals of this project as well as provide a few basic tutorials. During the kick-off meeting we want to enable groups to get to know each other as well as provide useful information to those who are not yet familiar with gravitational-wave searches based on machine learning. The tutorials will cover only the very basics, such as the expected signal morphologies for the different data sets, the noise characteristics of the detector, or a very basic example of training a neural network to search for gravitational waves. Details on the tutorials can be found [[here|Tutorials]].
 
