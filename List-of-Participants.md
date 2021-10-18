@@ -1,4 +1,15 @@
 On this page you can find a list of currently registered groups.
 
 ## Groups
- * 
+ * MFCNN
+     * Shichao Wu
+     * Dr. He Wang
+     * Prof. Zhoujian Cao
+     * Prof. Zong-Kuan Guo
+     * Dr. Zhixiang Ren
+ * GW@IITGN
+     * Lalit Pathak
+ * PyCBC
+     * Alexander H. Nitz
+ * CNN-Coinc
+     * Marlin B. Schäfer
