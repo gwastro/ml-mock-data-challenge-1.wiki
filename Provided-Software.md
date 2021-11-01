@@ -53,7 +53,7 @@ For further options and a description of them please refer to
 ./generate_data.py -h
 ```
 
-Note that the code will download a file called `segments.csv`. This file contains information on which GPS times to use for data generation. Irrespective of the data set specified by `--dataset` data will be generated in these segments. **ATTENTION!** If you specify `--dataset 4` the code will start to download a large (~127 GB) file containing real noise downsampled to 2 kHz. You can interrupt this download at any time and the function will pick up where it left off. However, the code is not able to generate any data for data set 4 before this file is downloaded completely. You can also download the file directly via
+Note that the code will download a file called `segments.csv`. This file contains information on which GPS times to use for data generation. Irrespective of the data set specified by `--dataset` data will be generated in these segments. **ATTENTION!** If you specify `--dataset 4` the code will start to download a large (~94 GB) file containing real noise downsampled to 2 kHz. You can interrupt this download at any time and the function will pick up where it left off. However, the code is not able to generate any data for data set 4 before this file is downloaded completely. You can also download the file directly via
 ```
 python -c "from generate_data import download_data; download_data()"
 ```
