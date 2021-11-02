@@ -13,3 +13,6 @@ On this page you can find a list of currently registered groups.
      * Alexander H. Nitz
  * CNN-Coinc
      * Marlin B. Schäfer
+ * TPI FSU Jena
+     * Ondřej Zelenka
+     * Bernd Brügmann
