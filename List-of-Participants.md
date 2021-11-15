@@ -16,3 +16,6 @@ On this page you can find a list of currently registered groups.
  * TPI FSU Jena
      * Ondřej Zelenka
      * Bernd Brügmann
+ * GWML@IUCAA
+     * Shreejit Jadhav
+     * Mihir Shrivastava
