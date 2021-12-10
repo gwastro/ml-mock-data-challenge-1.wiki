@@ -15,7 +15,7 @@ source <env-name>
 To install an appropriate version of PyCBC use
 ```
 pip install --upgrade pip setuptools
-pip install -e git+https://github.com/gwastro/pycbc.git@4a8ec70d5cd86322e1cbec760568ba34f33173d8#egg=pycbc
+pip install -e git+https://github.com/gwastro/pycbc.git@efeaeb60296e15d842368d4cc9fe038b4b07ebcf#egg=pycbc
 ```
 All other dependencies should be installed automatically.
 
