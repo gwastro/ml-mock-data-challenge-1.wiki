@@ -12,12 +12,11 @@ We recommend to use a virtual environment for this mock data challenge. To creat
 virtualenv -p python3.7 <env-name>
 source <env-name>
 ```
-To install an appropriate version of PyCBC use
+To install an appropriate version of PyCBC simply install the requirements after cloning the repository by
 ```
 pip install --upgrade pip setuptools
-pip install -e git+https://github.com/gwastro/pycbc.git@efeaeb60296e15d842368d4cc9fe038b4b07ebcf#egg=pycbc
+pip install -r requirements.txt
 ```
-All other dependencies should be installed automatically.
 
 To download the code you can simply clone this repository to a suitable location on your machine by executing the command below in the desired directory.
 ```
