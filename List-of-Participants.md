@@ -35,3 +35,5 @@ On this page you can find a list of currently registered groups.
      * Panagiotis Iosif
      * Nikolaos Stergioulas
      * Alexandra Apostolidou
+ * Transformers
+     * Yifan Wang
