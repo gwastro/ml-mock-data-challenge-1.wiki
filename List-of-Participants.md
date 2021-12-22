@@ -25,3 +25,13 @@ On this page you can find a list of currently registered groups.
      * Yusuke Sakai
      * Hirotaka Takahashi
      * Kentaro Somiya
+ * Virgo-AUTh
+     * Paraskevi Nousi
+     * Nikolaos Passalis
+     * Anastasios Tefas
+     * Styliani-Christina Fragkouli
+     * Alexandra Eleni Koloniari
+     * Georgia Theodoropoulou
+     * Panagiotis Iosif
+     * Nikolaos Stergioulas
+     * Alexandra Apostolidou
