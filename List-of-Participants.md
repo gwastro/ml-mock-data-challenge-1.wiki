@@ -37,3 +37,8 @@ On this page you can find a list of currently registered groups.
      * Alexandra Apostolidou
  * Transformers
      * Yifan Wang
+ * SPIIR
+     * Damon Beveridge
+     * Chayan Chatterjee
+     * Alistair Mcleod
+     * Prof. Linqing Wen
