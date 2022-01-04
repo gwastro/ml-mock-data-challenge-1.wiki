@@ -2,7 +2,7 @@ On this page you can find information about the projected timeline for the mock 
 
 * September 30th, 2021: Public announcement of the mock data challenge MLGWSC-1
 * October 12th, 2021: [Kick-off meeting](#Kick-off-meeting) (introduction and [[tutorials|Tutorials]])
-* December 31st, 2021: [Deadline for registration](#Deadline-for-registration)
+* December 31st, 2021: [Deadline for registration](#Registration-deadline)
 * March 31st, 2022: [Submission deadline](#Submission-deadline)
 * April 7th, 2022: [Validation set result confirmation deadline](#Validation-set-result-confirmation-deadline)
 * April 13th, 2022: [Short summary deadline](#Short-summary-deadline)
@@ -32,7 +32,7 @@ Below you can find the schedule
 | 17:45 - 18:30 | Tutorial: Machine learning basics                                                                |
 
 ## Registration deadline
-On this date you will need to have declared your intend to participate in the MLGWSC-1. To do so please send a mail to [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de). You will not yet need to submit any algorithms!
+Registration is officially closed. However, since we still have capacity, please get in touch with us prior to the [Submission deadline](#Submission-deadline) at [mlgwsc@aei.mpg.de](mailto:mlgwsc@aei.mpg.de) if you would still like to participate. You will not yet need to submit any algorithms!
 
 ## Submission deadline
 This is the deadline at which you will need to have submitted your algorithm. For details on the submission procedure refer to [[this page|Submission-details]]. It is enough to submit your network by this date. The results on the validation set must not yet be confirmed. (See next section for details on the validation results confirmation deadline)
