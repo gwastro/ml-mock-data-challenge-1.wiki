@@ -7,8 +7,6 @@ On this page you can find a list of currently registered groups.
      * Prof. Zhoujian Cao
      * Prof. Zong-Kuan Guo
      * Dr. Zhixiang Ren
- * GW@IITGN
-     * Lalit Pathak
  * PyCBC
      * Alexander H. Nitz
  * CNN-Coinc
@@ -16,15 +14,6 @@ On this page you can find a list of currently registered groups.
  * TPI FSU Jena
      * Ondřej Zelenka
      * Bernd Brügmann
- * GWML@IUCAA
-     * Shreejit Jadhav
-     * Mihir Shrivastava
- * Overfitting
-     * Seiya Sasaoka 
-     * Yilun Hou
-     * Yusuke Sakai
-     * Hirotaka Takahashi
-     * Kentaro Somiya
  * Virgo-AUTh
      * Paraskevi Nousi
      * Nikolaos Passalis
@@ -35,5 +24,8 @@ On this page you can find a list of currently registered groups.
      * Panagiotis Iosif
      * Nikolaos Stergioulas
      * Alexandra Apostolidou
- * Transformers
-     * Yifan Wang
+ * cWB
+     * Francesco Salemi
+     * Gabriele Vedovato
+     * Sergey Klimenko
+     * Tanmaya Mishra
